@@ -22,6 +22,10 @@ The receipt can be **copied** or **exported** directly for archiving — a plain
 
 ## Session history
 
+:::note Version note
+Search, individual receipt details, and individual history-receipt exports described below are implemented in the latest source and will ship in a subsequent release. The v0.4.0 release supports the history list and whole-run export.
+:::
+
 The **Session history** page lists this launch's receipts newest first. Search by **serial number, device name, or model** using case-insensitive partial matches; clear the search field to restore the full list.
 
 Click **View receipt** on a record to see its device identity, stored config sections, and full completion timestamp, then copy or export that receipt. **Export history** at the top exports all receipts from the current launch, regardless of the search filter. Records contain section names, not configuration field values such as SSIDs or passwords.

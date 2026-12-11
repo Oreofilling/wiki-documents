@@ -6,10 +6,17 @@ All notable changes to the CamThink Wiki documentation will be documented in thi
 
 > This changelog reflects updates starting from **2025-12-23**. Major changes prior to this date are not recorded.
 
+## [2026-12-11]
+
+### Changed
+- **NeoLinker downloads and history guidance**: use a permanent latest-release URL for Windows and macOS packages; document history lookup, individual receipt details, copying, and single-receipt export. Distinguish the v0.4.0 release from development changes to macOS settings persistence and history actions (zh + en).
+
 ## [2026-12-03]
 
 ### Changed
 - **NeoLinker docs match what the app really does**: the device-hotspot channel is described as it ships — NeoLinker joins the hotspot and opens the device's own configuration page; there is no in-app session or receipt over softAP, so the NE301 is configured on its own web page, and the delivery preview, one-click reconnect, draft handling, and on-page delivery errors are worded as in the UI. The EK410 notes follow firmware 1.3.13 (Wi-Fi + MQTT rollback and the provisioning window closing after MQTT is saved since 1.3.12, MAIN click to leave since 1.3.11), the MQTT server address is documented as editable, the macOS build is no longer labelled experimental, and v0.3.0's two known issues (nothing is scanned when Bluetooth is unavailable; no MQTT server-address field) are listed (zh + en). Screenshots are re-rendered from the current build with an NE101 as the session device. The NE301 Bluetooth channel is listed as supported (a double click on the capture button opens its provisioning window), and open-ended status wording (planned, adapted but unverified, least field-tested, module-dependent) is removed from the support tables; the EK410 hotspot guide and the NE101 / NE301 quick-start tips are aligned.
+
+- **NeoEyes NE503 docs synced with NeoRuntime v1.2.0 (OS 1.13.0) release**: Added an Upgrade Notes section to the software deployment page — the upgrade order changes since v1.2.0 (confirm aipc firmware v1.1.1 first, then OS 1.12.0 → 1.13.0, then aipc v1.1.1 → v1.2.0), the full OS and aipc upgrade paths, rollback restrictions (no OTA rollback to OS 1.12.0 / aipc v1.1.1 after OS 1.13.0 + aipc v1.2.0; rolling back to v1.1.1 or earlier requires OS 1.12.0), the MCU auto-upgrade rule (boot-time only, versions below v0.1.9, not downgraded by application rollback), and pre-upgrade checks including SHA-256 verification. Updated the OS compatibility example to v1.2.0 / OS 1.13.0 and the MCU example to 0.1.9.0. Documented the Auto Iris toggle for the AF0832 lens (Control tab, screenshot refreshed), the optional GNSS location card on the dashboard, and RS-485 frame subscription via the API (Python SDK v0.8.2+) in peripherals (full bilingual support).
 
 ## [2026-12-02]
 

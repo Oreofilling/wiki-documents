@@ -47,6 +47,10 @@ If the embedded browser fails to start, the panel lets you open the device page 
 - The UI supports **English / 中文** and **light / dark** themes;
 - Switch from the top-right corner or the **Settings page**; the choice is persisted across launches.
 
+:::note macOS version note
+The v0.4.0 macOS release does not persist language or theme across launches. This is fixed in the latest source and will ship in a subsequent release; Windows settings persistence is unaffected.
+:::
+
 ## macOS
 
 The macOS build supports Apple Silicon and shares the Windows feature set: BLE / device-hotspot / LAN discovery, provisioning, receipts, the self-check's Wi-Fi state, embedded device web pages, and camera QR scanning. Hotspot discovery and the hotspot join have been verified on a Mac running macOS 26.
