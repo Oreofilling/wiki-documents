@@ -19,7 +19,7 @@ sidebar_label: "Quick Start"
 
 ## 1. 下载并运行
 
-从 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases) 下载最新的 `NeoLinker_v*_windows_x64.zip`，解压到任意目录，双击 `NeoLinker.exe`。无需安装。
+从 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases/latest) 下载最新的 `NeoLinker_v*_windows_x64.zip`，解压到任意目录，双击 `NeoLinker.exe`。无需安装。
 
 <img src="/img/neolinker/selfcheck-zh.webp" alt="环境自检页" />
 

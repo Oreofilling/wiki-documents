@@ -19,7 +19,7 @@ Take one NE101 from configuration mode to a finished receipt over the **BLE chan
 
 ## 1. Download and run
 
-Download the latest `NeoLinker_v*_windows_x64.zip` from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases), unzip it anywhere, and double-click `NeoLinker.exe`. No installer.
+Download the latest `NeoLinker_v*_windows_x64.zip` from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases/latest), unzip it anywhere, and double-click `NeoLinker.exe`. No installer.
 
 <img src="/img/neolinker/selfcheck-en.webp" alt="Self-check page" />
 

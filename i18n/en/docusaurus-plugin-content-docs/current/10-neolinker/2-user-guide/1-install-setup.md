@@ -10,9 +10,9 @@ NeoLinker is a portable app: unzip and run. On Windows the environment requireme
 
 ## Download and run
 
-1. Download the latest `NeoLinker_v*_windows_x64.zip` from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases);
-2. Unzip it to any writable folder;
-3. Double-click `NeoLinker.exe`.
+1. Open the permanent [latest-release download page](https://github.com/camthink-ai/NeoLinker/releases/latest), which automatically points to the newest stable release;
+2. Choose `NeoLinker_v*_windows_x64.zip` for Windows x64 or `NeoLinker_v*_macos_arm64.zip` for macOS (Apple Silicon);
+3. Unzip to a writable folder, then run `NeoLinker.exe` on Windows or open `NeoLinker.app` on macOS (see the first-launch instructions below).
 
 Runs with normal user rights, but **on Windows the softAP channel's hotspot enumeration needs administrator rights** — without elevation that channel degrades automatically (BLE / LAN are unaffected). Uninstall by deleting the folder.
 
@@ -51,7 +51,7 @@ If the embedded browser fails to start, the panel lets you open the device page 
 
 The macOS build supports Apple Silicon and shares the Windows feature set: BLE / device-hotspot / LAN discovery, provisioning, receipts, the self-check's Wi-Fi state, embedded device web pages, and camera QR scanning. Hotspot discovery and the hotspot join have been verified on a Mac running macOS 26.
 
-Getting a build: run the `ci` workflow manually with **build** enabled under [NeoLinker's Actions](https://github.com/camthink-ai/NeoLinker/actions/workflows/ci.yml), then download the `neolinker-macos-arm64` artifact. The artifact is unsigned: right-click the app and choose "Open" the first time. Because it is unsigned, a new build may make the system ask for the two permissions below again.
+Download `NeoLinker_v*_macos_arm64.zip` from the [latest-release download page](https://github.com/camthink-ai/NeoLinker/releases/latest), unzip it, and open `NeoLinker.app`. No CI run or Actions artifact is needed. The app is unsigned: right-click the app and choose "Open" the first time. Because it is unsigned, a new build may make the system ask for the two permissions below again.
 
 Scanning for device hotspots needs **Location Services** authorization: macOS only shows Wi-Fi network names to apps that have it, and NeoLinker never reads your position. The first scan asks for it; while it is not granted the AP channel shows as limited, and the AP card's details offer a shortcut to the setting.
 

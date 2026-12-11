@@ -31,7 +31,7 @@ sidebar_label: "Troubleshooting"
 
 **现象**：设备出现在列表里，但机型一栏不是具体型号。
 
-- 应用版本过旧，还不认识这台设备：已发布的 v0.3.0 只支持 NE101 / NE301 / NE503，EK410 支持在后续版本提供。到 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases) 更新到最新版本；
+- 应用版本过旧，还不认识这台设备：已发布的 v0.3.0 只支持 NE101 / NE301 / NE503，EK410 支持在后续版本提供。到 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases/latest) 更新到最新版本；
 - 版本号显示在应用侧栏底部。注意已发布的 v0.3.0 有一个已知问题：侧栏和导出回执里显示的版本是 v0.2.0，属显示错误，后续版本已修复。
 
 ## 蓝牙配对失败 / 连接超时

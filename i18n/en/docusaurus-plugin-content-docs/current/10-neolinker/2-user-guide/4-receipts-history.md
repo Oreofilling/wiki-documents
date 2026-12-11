@@ -22,7 +22,9 @@ The receipt can be **copied** or **exported** directly for archiving — a plain
 
 ## Session history
 
-The **Session history** page in the sidebar lists past sessions with details and export. During a run, "what was configured on this unit" is one serial-number lookup away.
+The **Session history** page lists this launch's receipts newest first. Search by **serial number, device name, or model** using case-insensitive partial matches; clear the search field to restore the full list.
+
+Click **View receipt** on a record to see its device identity, stored config sections, and full completion timestamp, then copy or export that receipt. **Export history** at the top exports all receipts from the current launch, regardless of the search filter. Records contain section names, not configuration field values such as SSIDs or passwords.
 
 <img src="/img/neolinker/history-en.webp" alt="Session history page: the sessions recorded in this launch" />
 

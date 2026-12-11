@@ -30,7 +30,7 @@ Work through the scenarios below. If nothing helps, open an issue in the [NeoLin
 
 **Symptom**: the device appears in the list, but the model column does not name a model.
 
-- The app is too old to know this device: the released v0.3.0 supports NE101 / NE301 / NE503 only; EK410 support arrives in a later release. Update to the latest version from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases);
+- The app is too old to know this device: the released v0.3.0 supports NE101 / NE301 / NE503 only; EK410 support arrives in a later release. Update to the latest version from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases/latest);
 - The version is shown at the bottom of the app's sidebar. Note a known issue in the released v0.3.0: the sidebar and exported receipts show v0.2.0 — a display error, fixed in later versions.
 
 ## Bluetooth pairing fails / connect times out

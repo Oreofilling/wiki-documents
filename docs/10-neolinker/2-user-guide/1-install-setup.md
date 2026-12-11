@@ -11,9 +11,9 @@ NeoLinker 是免安装的绿色软件：解压即用。在 Windows 上，运行�
 
 ## 下载与运行
 
-1. 从 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases) 下载最新的 `NeoLinker_v*_windows_x64.zip`；
-2. 解压到任意有写权限的目录；
-3. 双击 `NeoLinker.exe` 运行。
+1. 打开固定的[最新版本下载页](https://github.com/camthink-ai/NeoLinker/releases/latest)，此链接会自动指向最新正式版本；
+2. Windows x64 选择 `NeoLinker_v*_windows_x64.zip`；macOS（Apple 芯片）选择 `NeoLinker_v*_macos_arm64.zip`；
+3. 解压到有写权限的目录，Windows 运行 `NeoLinker.exe`，macOS 打开 `NeoLinker.app`（首次打开方式见下文）。
 
 以普通权限即可运行；但在 **Windows 上，softAP 通道的热点枚举需要管理员权限**——未提权时该通道自动降级（BLE / LAN 通道不受影响）。卸载即删除目录。
 
@@ -52,7 +52,7 @@ NeoLinker 是免安装的绿色软件：解压即用。在 Windows 上，运行�
 
 macOS 版支持 Apple 芯片，功能与 Windows 一致：BLE / 设备热点 / 局域网发现、配网、回执、自检页的 Wi-Fi 状态、应用内设备网页和摄像头扫码。设备热点的发现与加入已在 macOS 26 的真机上验证过。
 
-获取构建：到 [NeoLinker 的 Actions](https://github.com/camthink-ai/NeoLinker/actions/workflows/ci.yml) 手动运行 `ci` 工作流并勾选 **build**，完成后下载 `neolinker-macos-arm64` 产物。产物未签名：首次打开时在应用上右键选择"打开"。因为没有签名，换用新的构建后，系统可能会重新询问下面两项权限。
+从[最新版本下载页](https://github.com/camthink-ai/NeoLinker/releases/latest) 获取 `NeoLinker_v*_macos_arm64.zip`，解压后打开 `NeoLinker.app`。无需运行 CI 或下载 Actions 产物。应用未签名：首次打开时在应用上右键选择"打开"。因为没有签名，换用新的构建后，系统可能会重新询问下面两项权限。
 
 扫描设备热点需要**定位服务**授权：macOS 只把 Wi-Fi 网络名称提供给已获定位授权的应用，NeoLinker 不会读取你的位置。首次扫描时系统会询问；未授权时 AP 通道显示为受限，AP 详情卡提供跳转到该设置的入口。
 

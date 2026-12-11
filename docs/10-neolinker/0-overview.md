@@ -74,7 +74,12 @@ flowchart TB
 | 蓝牙 | BLE 通道需要蓝牙适配器（已发布的 v0.3.0 在蓝牙不可用时无法扫描，见[故障排除](./2-user-guide/5-troubleshooting.md)） |
 | 安装方式 | 免安装——解压即用 |
 
-从 [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases) 下载最新的 `NeoLinker_v*_windows_x64.zip`，解压后直接运行 `NeoLinker.exe`。
+从 [GitHub 最新版本](https://github.com/camthink-ai/NeoLinker/releases/latest) 选择对应平台的安装包。此链接固定不变，发布新版本后会自动指向最新版。
+
+| 平台 | 安装包 | 运行方式 |
+| ---- | ---- | ---- |
+| Windows x64 | `NeoLinker_v*_windows_x64.zip` | 解压后运行 `NeoLinker.exe` |
+| macOS（Apple 芯片） | `NeoLinker_v*_macos_arm64.zip` | 解压后打开 `NeoLinker.app`；首次打开见[安装与环境](./2-user-guide/1-install-setup.md) |
 
 :::note 版本说明
 EK410 支持、NE301 蓝牙配网和 macOS 版本在 v0.3.0 之后的版本里提供。已发布的 v0.3.0 及更早版本仅支持 Windows，机型为 NE101 / NE301 / NE503，并有两个已知问题（见[故障排除](./2-user-guide/5-troubleshooting.md)）。

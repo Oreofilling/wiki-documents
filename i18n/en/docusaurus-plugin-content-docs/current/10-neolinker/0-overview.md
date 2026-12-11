@@ -73,7 +73,12 @@ How to put each model into provisioning mode is covered in [Discover Devices](./
 | Bluetooth | A Bluetooth adapter is required for the BLE channel (the released v0.3.0 cannot scan at all when Bluetooth is unavailable — see [Troubleshooting](./2-user-guide/5-troubleshooting.md)) |
 | Install | None — unzip and run |
 
-Grab the latest `NeoLinker_v*_windows_x64.zip` from [GitHub Releases](https://github.com/camthink-ai/NeoLinker/releases), unzip, and run `NeoLinker.exe`.
+Choose the package for your platform from the [latest GitHub release](https://github.com/camthink-ai/NeoLinker/releases/latest). This permanent link automatically points to the newest release as versions are published.
+
+| Platform | Package | Run |
+| ---- | ---- | ---- |
+| Windows x64 | `NeoLinker_v*_windows_x64.zip` | Unzip and run `NeoLinker.exe` |
+| macOS (Apple Silicon) | `NeoLinker_v*_macos_arm64.zip` | Unzip and open `NeoLinker.app`; see [Install & Setup](./2-user-guide/1-install-setup.md) for the first launch |
 
 :::note Version note
 EK410 support, NE301 Bluetooth provisioning, and the macOS build arrive in versions after v0.3.0. v0.3.0 and earlier are Windows-only, support NE101 / NE301 / NE503, and have two known issues — see [Troubleshooting](./2-user-guide/5-troubleshooting.md).
